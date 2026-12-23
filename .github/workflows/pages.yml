@@ -20,6 +20,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unzip website
         run: unzip -o nd-restaurant-ai-studio.zip
+      - name: Copy public assets
+        run: cp -r ai-studio/public/. ai-studio/
       - uses: actions/configure-pages@v5
         with:
           enablement: true
